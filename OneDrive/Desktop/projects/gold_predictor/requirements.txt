@@ -1,0 +1,11 @@
+# =============================================
+#   GOLD PREDICTOR - Required Python Libraries
+#   Install all at once with:
+#   pip install -r requirements.txt
+# =============================================
+
+yfinance>=0.2.0         # Downloads stock/gold data from internet
+pandas>=1.5.0           # Works with tables of data
+numpy>=1.23.0           # Math calculations
+matplotlib>=3.6.0       # Drawing charts
+scikit-learn>=1.1.0     # Machine learning (our prediction model)
